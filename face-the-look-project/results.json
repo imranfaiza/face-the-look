@@ -1,0 +1,502 @@
+[
+ {
+  "query": "grungy smudged liner for a concert",
+  "method": "TF-IDF",
+  "p3": 1.0,
+  "top3": [
+   41,
+   40,
+   33
+  ]
+ },
+ {
+  "query": "grungy smudged liner for a concert",
+  "method": "BM25",
+  "p3": 1.0,
+  "top3": [
+   41,
+   40,
+   33
+  ]
+ },
+ {
+  "query": "grungy smudged liner for a concert",
+  "method": "Semantic",
+  "p3": 1.0,
+  "top3": [
+   41,
+   33,
+   40
+  ]
+ },
+ {
+  "query": "grungy smudged liner for a concert",
+  "method": "Blend",
+  "p3": 1.0,
+  "top3": [
+   41,
+   40,
+   33
+  ]
+ },
+ {
+  "query": "grungy smudged liner for a concert",
+  "method": "Personalized",
+  "p3": 1.0,
+  "top3": [
+   40,
+   33,
+   3
+  ]
+ },
+ {
+  "query": "subtle makeup for guys",
+  "method": "TF-IDF",
+  "p3": 0.67,
+  "top3": [
+   30,
+   36,
+   34
+  ]
+ },
+ {
+  "query": "subtle makeup for guys",
+  "method": "BM25",
+  "p3": 0.67,
+  "top3": [
+   30,
+   36,
+   34
+  ]
+ },
+ {
+  "query": "subtle makeup for guys",
+  "method": "Semantic",
+  "p3": 0.0,
+  "top3": [
+   38,
+   2,
+   22
+  ]
+ },
+ {
+  "query": "subtle makeup for guys",
+  "method": "Blend",
+  "p3": 0.67,
+  "top3": [
+   34,
+   30,
+   36
+  ]
+ },
+ {
+  "query": "subtle makeup for guys",
+  "method": "Personalized",
+  "p3": 0.67,
+  "top3": [
+   34,
+   30,
+   36
+  ]
+ },
+ {
+  "query": "glowy dewy skin for summer",
+  "method": "TF-IDF",
+  "p3": 1.0,
+  "top3": [
+   28,
+   39,
+   13
+  ]
+ },
+ {
+  "query": "glowy dewy skin for summer",
+  "method": "BM25",
+  "p3": 1.0,
+  "top3": [
+   28,
+   39,
+   13
+  ]
+ },
+ {
+  "query": "glowy dewy skin for summer",
+  "method": "Semantic",
+  "p3": 1.0,
+  "top3": [
+   28,
+   39,
+   13
+  ]
+ },
+ {
+  "query": "glowy dewy skin for summer",
+  "method": "Blend",
+  "p3": 1.0,
+  "top3": [
+   28,
+   39,
+   13
+  ]
+ },
+ {
+  "query": "glowy dewy skin for summer",
+  "method": "Personalized",
+  "p3": 1.0,
+  "top3": [
+   28,
+   39,
+   13
+  ]
+ },
+ {
+  "query": "bold red lips for date night",
+  "method": "TF-IDF",
+  "p3": 0.67,
+  "top3": [
+   19,
+   22,
+   26
+  ]
+ },
+ {
+  "query": "bold red lips for date night",
+  "method": "BM25",
+  "p3": 1.0,
+  "top3": [
+   19,
+   22,
+   20
+  ]
+ },
+ {
+  "query": "bold red lips for date night",
+  "method": "Semantic",
+  "p3": 0.0,
+  "top3": [
+   47,
+   45,
+   24
+  ]
+ },
+ {
+  "query": "bold red lips for date night",
+  "method": "Blend",
+  "p3": 0.67,
+  "top3": [
+   22,
+   19,
+   18
+  ]
+ },
+ {
+  "query": "bold red lips for date night",
+  "method": "Personalized",
+  "p3": 0.67,
+  "top3": [
+   22,
+   45,
+   19
+  ]
+ },
+ {
+  "query": "winged liner that lifts my eyes",
+  "method": "TF-IDF",
+  "p3": 0.33,
+  "top3": [
+   43,
+   10,
+   12
+  ]
+ },
+ {
+  "query": "winged liner that lifts my eyes",
+  "method": "BM25",
+  "p3": 0.33,
+  "top3": [
+   43,
+   10,
+   12
+  ]
+ },
+ {
+  "query": "winged liner that lifts my eyes",
+  "method": "Semantic",
+  "p3": 0.0,
+  "top3": [
+   4,
+   31,
+   23
+  ]
+ },
+ {
+  "query": "winged liner that lifts my eyes",
+  "method": "Blend",
+  "p3": 0.33,
+  "top3": [
+   43,
+   4,
+   12
+  ]
+ },
+ {
+  "query": "winged liner that lifts my eyes",
+  "method": "Personalized",
+  "p3": 0.33,
+  "top3": [
+   43,
+   12,
+   11
+  ]
+ },
+ {
+  "query": "colorful graphic liner festival",
+  "method": "TF-IDF",
+  "p3": 0.67,
+  "top3": [
+   21,
+   18,
+   27
+  ]
+ },
+ {
+  "query": "colorful graphic liner festival",
+  "method": "BM25",
+  "p3": 1.0,
+  "top3": [
+   21,
+   29,
+   18
+  ]
+ },
+ {
+  "query": "colorful graphic liner festival",
+  "method": "Semantic",
+  "p3": 0.67,
+  "top3": [
+   18,
+   21,
+   27
+  ]
+ },
+ {
+  "query": "colorful graphic liner festival",
+  "method": "Blend",
+  "p3": 1.0,
+  "top3": [
+   21,
+   18,
+   29
+  ]
+ },
+ {
+  "query": "colorful graphic liner festival",
+  "method": "Personalized",
+  "p3": 1.0,
+  "top3": [
+   29,
+   21,
+   18
+  ]
+ },
+ {
+  "query": "fuller looking lips",
+  "method": "TF-IDF",
+  "p3": 0.67,
+  "top3": [
+   45,
+   44,
+   35
+  ]
+ },
+ {
+  "query": "fuller looking lips",
+  "method": "BM25",
+  "p3": 0.67,
+  "top3": [
+   45,
+   44,
+   35
+  ]
+ },
+ {
+  "query": "fuller looking lips",
+  "method": "Semantic",
+  "p3": 0.0,
+  "top3": [
+   35,
+   25,
+   24
+  ]
+ },
+ {
+  "query": "fuller looking lips",
+  "method": "Blend",
+  "p3": 0.67,
+  "top3": [
+   45,
+   35,
+   44
+  ]
+ },
+ {
+  "query": "fuller looking lips",
+  "method": "Personalized",
+  "p3": 0.67,
+  "top3": [
+   45,
+   44,
+   35
+  ]
+ },
+ {
+  "query": "party glam for deep skin",
+  "method": "TF-IDF",
+  "p3": 0.67,
+  "top3": [
+   37,
+   38,
+   0
+  ]
+ },
+ {
+  "query": "party glam for deep skin",
+  "method": "BM25",
+  "p3": 0.67,
+  "top3": [
+   37,
+   38,
+   0
+  ]
+ },
+ {
+  "query": "party glam for deep skin",
+  "method": "Semantic",
+  "p3": 0.33,
+  "top3": [
+   0,
+   44,
+   17
+  ]
+ },
+ {
+  "query": "party glam for deep skin",
+  "method": "Blend",
+  "p3": 0.67,
+  "top3": [
+   37,
+   0,
+   38
+  ]
+ },
+ {
+  "query": "party glam for deep skin",
+  "method": "Personalized",
+  "p3": 0.67,
+  "top3": [
+   37,
+   0,
+   38
+  ]
+ },
+ {
+  "query": "quick everyday natural look",
+  "method": "TF-IDF",
+  "p3": 0.67,
+  "top3": [
+   38,
+   31,
+   36
+  ]
+ },
+ {
+  "query": "quick everyday natural look",
+  "method": "BM25",
+  "p3": 0.67,
+  "top3": [
+   31,
+   38,
+   36
+  ]
+ },
+ {
+  "query": "quick everyday natural look",
+  "method": "Semantic",
+  "p3": 0.33,
+  "top3": [
+   31,
+   2,
+   37
+  ]
+ },
+ {
+  "query": "quick everyday natural look",
+  "method": "Blend",
+  "p3": 0.67,
+  "top3": [
+   31,
+   38,
+   36
+  ]
+ },
+ {
+  "query": "quick everyday natural look",
+  "method": "Personalized",
+  "p3": 0.67,
+  "top3": [
+   31,
+   38,
+   36
+  ]
+ },
+ {
+  "query": "sultry smokey eye",
+  "method": "TF-IDF",
+  "p3": 0.67,
+  "top3": [
+   22,
+   11,
+   23
+  ]
+ },
+ {
+  "query": "sultry smokey eye",
+  "method": "BM25",
+  "p3": 0.67,
+  "top3": [
+   11,
+   22,
+   23
+  ]
+ },
+ {
+  "query": "sultry smokey eye",
+  "method": "Semantic",
+  "p3": 0.0,
+  "top3": [
+   45,
+   22,
+   19
+  ]
+ },
+ {
+  "query": "sultry smokey eye",
+  "method": "Blend",
+  "p3": 0.67,
+  "top3": [
+   22,
+   11,
+   26
+  ]
+ },
+ {
+  "query": "sultry smokey eye",
+  "method": "Personalized",
+  "p3": 0.67,
+  "top3": [
+   22,
+   11,
+   26
+  ]
+ }
+]
